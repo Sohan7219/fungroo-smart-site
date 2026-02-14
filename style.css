@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Funngro for Teens | Learn, Work & Earn</title>
+    <meta name="description" content="Teenagers can learn new skills, work on real projects, earn money and build portfolios with Funngro.">
+    <meta name="keywords" content="teen freelancing, student jobs, earn online teens, Funngro teens">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f7fa;
+            color: #333;
+        }
+
+        header {
+            background: #1e88e5;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        section {
+            padding: 30px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h1, h2 {
+            margin-bottom: 15px;
+        }
+
+        ul, ol {
+            line-height: 1.8;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #ffca28;
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #222;
+            color: white;
+        }
+
+        footer a {
+            color: #ffca28;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Learn, Work & Earn as a Teen</h1>
+    <p>Real projects. Real experience. Real earnings.</p>
+    <a href="#" class="btn">Start Working</a>
+</header>
+
+<section>
+    <h2>Popular Skills</h2>
+    <ul>
+        <li>Graphic Design - Create stunning visuals for brands</li>
+        <li>Web Development - Build websites and apps</li>
+        <li>Social Media Marketing - Manage online presence</li>
+        <li>Content Writing - Craft engaging articles and blogs</li>
+    </ul>
+</section>
+
+<section>
+    <h2>How It Works</h2>
+    <ol>
+        <li>Create your profile and showcase your interests</li>
+        <li>Select your skills and get skill-building resources</li>
+        <li>Complete projects, earn money, and build your portfolio</li>
+    </ol>
+</section>
+
+<section>
+    <h2>Benefits</h2>
+    <ul>
+        <li>✔ Earn certificates for completed skills</li>
+        <li>✔ Build a professional portfolio to impress future employers</li>
+        <li>✔ Flexible work schedule that fits around school</li>
+    </ul>
+</section>
+
+<section>
+    <h2>What Teens Say</h2>
+    <blockquote>
+        <p>"Funngro helped me learn web design and earn my first paycheck! It's awesome."</p>
+        <cite>- Alex, 16</cite>
+    </blockquote>
+</section>
+
+<footer>
+    <p>© 2026 Funngro Smart Website</p>
+    <a href="index
